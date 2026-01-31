@@ -32,7 +32,7 @@ To get a Channel ID: enable Developer Mode in Discord settings (App Settings →
 ### Windows
 
 ```bash
-git clone https://github.com/SimonBarnworthy/DiscordDoorBell.git
+git clone https://github.com/SimonMcCallum/DiscordDoorBell.git
 cd DiscordDoorBell
 pip install -r requirements.txt
 ```
@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ### Linux
 
 ```bash
-git clone https://github.com/SimonBarnworthy/DiscordDoorBell.git
+git clone https://github.com/SimonMcCallum/DiscordDoorBell.git
 cd DiscordDoorBell
 pip install -r requirements.txt
 ```
